@@ -33,7 +33,7 @@ dt{font-weight:700}dd{margin:0;color:var(--soft)}
 <header>
 <div>
 <h1>First Fight</h1>
-<p>You are the archer. Beat Harrow and knock down his tower. You play against the computer.</p>
+<p>Knock down the other tower before yours falls. Play a friend online, one against one, or fight the computer.</p>
 <a class="get" id="win" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.exe">Download for Windows</a>
 <small id="size">One file, 108 MB. Nothing to unpack or install.<br><a id="apk" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.apk">Get it for Android instead (28 MB)</a></small>
 </div>
@@ -46,29 +46,31 @@ dt{font-weight:700}dd{margin:0;color:var(--soft)}
 <li><b>Download</b> the file. If the browser asks, choose Keep.</li>
 <li><b>Double-click</b> it.</li>
 <li>If Windows shows a blue warning, click <b>More info</b>, then <b>Run anyway</b>. It appears because this test game isn't signed.</li>
+<li>To play a friend, choose <b>Play online</b> and type the join code you were sent. You both do this, and the fight starts by itself.</li>
 </ol>
 </section>
 <section id="keys">
 <h2>Keys</h2>
+<p>Online you are the archer or Harrow with his plough. If you meet again, you swap.</p>
 <dl>
 <dt>W A S D</dt><dd>walk</dd>
-<dt>Left mouse</dt><dd>hold to shoot</dd>
-<dt>1</dt><dd>long arrow</dd>
-<dt>2</dt><dd>net, then a long arrow hits harder</dd>
-<dt>3</dt><dd>side step</dd>
-<dt>4</dt><dd>birds</dd>
+<dt>Left mouse</dt><dd>hold to shoot or strike</dd>
+<dt>1</dt><dd>long arrow; Harrow: swing</dd>
+<dt>2</dt><dd>net, then a long arrow hits harder; Harrow: plough</dd>
+<dt>3</dt><dd>side step (archer)</dd>
+<dt>4</dt><dd>birds (archer)</dd>
 <dt>Esc</dt><dd>pause</dd>
 </dl>
 </section>
 </div></main>
-<footer>Version 0.3, a test. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
+<footer>Version 0.7, a test. If you have an older one, download it again to play online. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
 <script>
 // On an Android phone the big button gives the phone version.
 if (/Android/i.test(navigator.userAgent)) {
   const w = document.getElementById('win'), a = document.getElementById('apk'), href = w.href;
   w.href = a.href; w.textContent = 'Download for Android';
   document.getElementById('size').firstChild.textContent = 'One file, 28 MB. Open it and tap Install.';
-  document.getElementById('steps').innerHTML = '<li><b>Download</b> the file and open it.</li><li>If the phone asks, <b>allow</b> installs from this browser.</li><li>Tap <b>Install</b>, then open First Fight. Hold the phone sideways.</li>';
+  document.getElementById('steps').innerHTML = '<li><b>Download</b> the file and open it.</li><li>If the phone asks, <b>allow</b> installs from this browser.</li><li>Tap <b>Install</b>, then open First Fight. Hold the phone sideways.</li><li>To play a friend, tap <b>Play online</b> and type the join code you were sent. You both do this, and the fight starts by itself.</li>';
   document.getElementById('keys').hidden = true;
   a.href = href; a.textContent = 'Get it for Windows instead (108 MB)';
 }
