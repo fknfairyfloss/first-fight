@@ -63,14 +63,14 @@ dt{font-weight:700}dd{margin:0;color:var(--soft)}
 </dl>
 </section>
 </div></main>
-<footer>Version 0.7, a test. If you have an older one, download it again to play online. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
+<footer>Version 0.8, a test. Version 0.7 can still play online; anything older needs this one. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
 <script>
 // On an Android phone the big button gives the phone version.
 if (/Android/i.test(navigator.userAgent)) {
   const w = document.getElementById('win'), a = document.getElementById('apk'), href = w.href;
   w.href = a.href; w.textContent = 'Download for Android';
   document.getElementById('size').firstChild.textContent = 'One file, 28 MB. Open it and tap Install.';
-  document.getElementById('steps').innerHTML = '<li><b>Download</b> the file and open it.</li><li>If the phone asks, <b>allow</b> installs from this browser.</li><li>Tap <b>Install</b>, then open First Fight. Hold the phone sideways.</li><li>To play a friend, tap <b>Play online</b> and type the join code you were sent. You both do this, and the fight starts by itself.</li>';
+  document.getElementById('steps').innerHTML = '<li><b>Download</b> the file and open it. If nothing opens, open this page in your normal browser app and try again.</li><li>If the phone asks, <b>allow</b> installs from this browser.</li><li>Tap <b>Install</b>, then open First Fight. Hold the phone sideways.</li><li>To play a friend, tap <b>Play online</b> and type the join code you were sent. You both do this, and the fight starts by itself.</li>';
   document.getElementById('keys').hidden = true;
   a.href = href; a.textContent = 'Get it for Windows instead (108 MB)';
 }
