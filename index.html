@@ -13,7 +13,7 @@
 body{margin:0;background:var(--night);color:var(--ink);font:18px/1.5 "Alegreya Sans",system-ui,sans-serif}
 header{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(100vh,760px)}
 header div{padding:48px clamp(20px,5vw,72px);align-self:center}
-header img{width:100%;height:100%;object-fit:cover;object-position:88% 60%;display:block}
+header img{width:100%;height:100%;object-fit:cover;object-position:70% 60%;display:block}
 h1{font:600 clamp(52px,7vw,92px)/.95 Grenze,Georgia,serif;margin:0 0 16px}
 h2{font:600 34px/1.1 Grenze,Georgia,serif;margin:0 0 16px}
 p{margin:0 0 20px;max-width:36em}
@@ -33,11 +33,11 @@ dt{font-weight:700}dd{margin:0;color:var(--soft)}
 <header>
 <div>
 <h1>First Fight</h1>
-<p>Knock down the other tower before yours falls. Play a friend online, one against one, or fight the computer.</p>
+<p>Choose a champion and knock down the other tower before yours falls. Fight the computer, or try every move in the test area.</p>
 <a class="get" id="win" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.exe">Download for Windows</a>
-<small id="size">One file, 108 MB. Nothing to unpack or install.<br><a id="apk" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.apk">Get it for Android instead (28 MB)</a></small>
+<small id="size">One file, 146 MB. Nothing to unpack or install.<br><a id="apk" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.apk">Get it for Android instead (67 MB)</a></small>
 </div>
-<img src="fight.jpg" alt="The archer in blue and Harrow with his plough fight on a stone street at night">
+<img src="fight.jpg" alt="The archer in blue and Harrow in red fight among their soldiers on a stone street at night">
 </header>
 <main><div>
 <section>
@@ -46,33 +46,33 @@ dt{font-weight:700}dd{margin:0;color:var(--soft)}
 <li><b>Download</b> the file. If the browser asks, choose Keep.</li>
 <li><b>Double-click</b> it.</li>
 <li>If Windows shows a blue warning, click <b>More info</b>, then <b>Run anyway</b>. It appears because this test game isn't signed.</li>
-<li>To play a friend, choose <b>Play online</b> and type the join code you were sent. You both do this, and the fight starts by itself.</li>
+<li>Pick a champion, then <b>Lane</b> for a fight or <b>Test area</b> for the dummies.</li>
 </ol>
 </section>
 <section id="keys">
 <h2>Keys</h2>
-<p>Online you are the archer or Harrow with his plough. If you meet again, you swap.</p>
 <dl>
 <dt>W A S D</dt><dd>walk</dd>
-<dt>Left mouse</dt><dd>hold to shoot or strike</dd>
-<dt>1</dt><dd>long arrow; Harrow: swing</dd>
-<dt>2</dt><dd>net, then a long arrow hits harder; Harrow: plough</dd>
-<dt>3</dt><dd>side step (archer)</dd>
-<dt>4</dt><dd>birds (archer)</dd>
-<dt>Esc</dt><dd>pause</dd>
+<dt>Left mouse</dt><dd>hold to attack</dd>
+<dt>Space</dt><dd>jump and dodge, three in a row</dd>
+<dt>1 to 4</dt><dd>skills</dd>
+<dt>B</dt><dd>bandage</dd>
+<dt>5</dt><dd>potion</dd>
+<dt>T</dt><dd>go home to the camp and heal</dd>
+<dt>Esc</dt><dd>menu</dd>
 </dl>
 </section>
 </div></main>
-<footer>Version 0.8, a test. Version 0.7 can still play online; anything older needs this one. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
+<footer>Version 0.9, a test. Online play is off in this version until the server is updated. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
 <script>
 // On an Android phone the big button gives the phone version.
 if (/Android/i.test(navigator.userAgent)) {
   const w = document.getElementById('win'), a = document.getElementById('apk'), href = w.href;
   w.href = a.href; w.textContent = 'Download for Android';
-  document.getElementById('size').firstChild.textContent = 'One file, 28 MB. Open it and tap Install.';
-  document.getElementById('steps').innerHTML = '<li><b>Download</b> the file and open it. If nothing opens, open this page in your normal browser app and try again.</li><li>If the phone asks, <b>allow</b> installs from this browser.</li><li>Tap <b>Install</b>, then open First Fight. Hold the phone sideways.</li><li>To play a friend, tap <b>Play online</b> and type the join code you were sent. You both do this, and the fight starts by itself.</li>';
+  document.getElementById('size').firstChild.textContent = 'One file, 67 MB. Open it and tap Install or Update.';
+  document.getElementById('steps').innerHTML = '<li><b>Download</b> the file and open it. If nothing opens, open this page in your normal browser app and try again.</li><li>If the phone asks, <b>allow</b> installs from this browser.</li><li>Tap <b>Install</b>, then open First Fight. Hold the phone sideways.</li><li>Pick a champion, then <b>Lane</b> for a fight or <b>Test area</b> for the dummies.</li>';
   document.getElementById('keys').hidden = true;
-  a.href = href; a.textContent = 'Get it for Windows instead (108 MB)';
+  a.href = href; a.textContent = 'Get it for Windows instead (146 MB)';
 }
 </script>
 </body></html>
