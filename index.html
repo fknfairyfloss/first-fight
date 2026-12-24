@@ -35,7 +35,7 @@ dt{font-weight:700}dd{margin:0;color:var(--soft)}
 <h1>First Fight</h1>
 <p>Choose a champion and knock down the other tower before yours falls. Fight the computer, or try every move in the test area.</p>
 <a class="get" id="win" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.exe">Download for Windows</a>
-<small id="size">One file, 146 MB. Nothing to unpack or install.<br><a id="apk" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.apk">Get it for Android instead (67 MB)</a></small>
+<small id="size">One file, 175 MB. Nothing to unpack or install.<br><a id="apk" href="https://github.com/fknfairyfloss/first-fight/releases/latest/download/Game-Lab-First-Fight.apk">Get it for Android instead (95 MB)</a></small>
 </div>
 <img src="fight.jpg" alt="The archer in blue and Harrow in red fight among their soldiers on a stone street at night">
 </header>
@@ -63,16 +63,16 @@ dt{font-weight:700}dd{margin:0;color:var(--soft)}
 </dl>
 </section>
 </div></main>
-<footer>Version 0.9, a test. Online play is off in this version until the server is updated. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
+<footer>Version 0.10, a test. Online play is off in this version until the server is updated. Made with <a href="https://godotengine.org/license">Godot Engine</a>.</footer>
 <script>
 // On an Android phone the big button gives the phone version.
 if (/Android/i.test(navigator.userAgent)) {
   const w = document.getElementById('win'), a = document.getElementById('apk'), href = w.href;
   w.href = a.href; w.textContent = 'Download for Android';
-  document.getElementById('size').firstChild.textContent = 'One file, 67 MB. Open it and tap Install or Update.';
+  document.getElementById('size').firstChild.textContent = 'One file, 95 MB. Open it and tap Install or Update.';
   document.getElementById('steps').innerHTML = '<li><b>Download</b> the file and open it. If nothing opens, open this page in your normal browser app and try again.</li><li>If the phone asks, <b>allow</b> installs from this browser.</li><li>Tap <b>Install</b>, then open First Fight. Hold the phone sideways.</li><li>Pick a champion, then <b>Lane</b> for a fight or <b>Test area</b> for the dummies.</li>';
   document.getElementById('keys').hidden = true;
-  a.href = href; a.textContent = 'Get it for Windows instead (146 MB)';
+  a.href = href; a.textContent = 'Get it for Windows instead (175 MB)';
 }
 </script>
 </body></html>
